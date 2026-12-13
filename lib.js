@@ -21,6 +21,8 @@ function identify(d,p){
   if(P>=D)throw Error('الخطوة يجب أن تكون أصغر من القطر المقاس.');
   let best=COARSE[0];
   for(const row of COARSE){if(Math.abs(row[0]-D)<Math.abs(best[0]-D))best=row;}
+  const pitchMatch=COARSE.filter(r=>Math.abs(r[1]-P)<1e-9);
+  if(pitchMatch.length===1&&Math.abs(pitchMatch[0][0]-D)<=1.5)best=pitchMatch[0];
   return {size:best[0],coarse:best[1],fine:Math.abs(best[1]-P)>1e-9,drill:best[0]-P,tpi:25.4/P};
 }
 function table(){return COARSE.map(r=>({size:r[0],coarse:r[1],drill:r[0]-r[1],minor:r[0]-MINOR*r[1]}));}
