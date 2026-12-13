@@ -19,7 +19,7 @@ The page reports the drill, the depth of the thread, the minor diameter and the 
 
 The page reports the helix angle and the threads per inch. The default M8 × 1.25 gives 3.1687° and 20.32 threads per inch.
 
-**Card 3 — identifying a bolt.** With a measured major diameter and a measured pitch, the page picks the nearest size from the coarse metric series M3 to M24, says whether the pitch you measured is the coarse one or a fine one, and gives the tapping drill for the thread you actually have. The default 7.9 mm at 1.2 mm comes out as an M8 with a fine pitch and a 6.8 mm drill.
+**Card 3 — identifying a bolt.** With a measured major diameter and a measured pitch, the page picks the nearest size from the coarse metric series M3 to M24, says whether the pitch you measured is the coarse one or a fine one, and gives the tapping drill for the thread you actually have. The default 7.9 mm at 1.2 mm comes out as an M8 with a fine pitch and a 6.8 mm drill. When the measured pitch is exactly a standard coarse pitch and that size is within 1.5 mm of the measured diameter, the pitch decides: a worn or rolled thread measures under size, and a 10.9 mm crest with a 1.75 mm pitch is an M12, not an M10 with an odd pitch.
 
 ## Refusals (all in Arabic)
 
