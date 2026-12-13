@@ -1,0 +1,8 @@
+{
+"name": "amer-karim-threads-and-tapping",
+"private": true,
+"scripts": {
+"test": "node --test"
+},
+"license": "MIT"
+}
